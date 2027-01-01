@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: ai03-enterprise-knowledge-backend
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /api/v1/health

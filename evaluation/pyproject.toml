@@ -1,0 +1,14 @@
+[project]
+name = "enterprise-knowledge-ai-evaluation"
+version = "0.1.0"
+description = "Isolated RAGAS evaluation environment for Enterprise Knowledge AI (AI-03)"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "ragas>=0.2.5,<0.3.0",
+    "datasets>=3.0.0,<4.0.0",
+    "langchain-huggingface>=0.1.2,<0.2.0",
+    "httpx>=0.27.2,<0.28.0",
+    "pydantic>=2.9.0,<3.0.0",
+    "python-dotenv>=1.0.1,<2.0.0",
+    "psycopg[binary]>=3.2.3,<4.0.0",
+]

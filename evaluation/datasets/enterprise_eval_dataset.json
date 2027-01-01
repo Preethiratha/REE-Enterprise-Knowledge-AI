@@ -1,0 +1,72 @@
+[
+  {
+    "id": "eval-01",
+    "question": "Who may approve projects with budgets up to $100,000?",
+    "answer": "Projects with budgets up to $100,000 may be approved by the Department Head.",
+    "contexts": ["Projects with budgets up to $100,000 may be approved by the Department Head."],
+    "reference_answer": "Projects with budgets up to $100,000 may be approved by the Department Head."
+  },
+  {
+    "id": "eval-02",
+    "question": "What approval is required for project budgets above $100,000?",
+    "answer": "Projects with budgets above $100,000 require department-level review and executive finance sign-off.",
+    "contexts": ["Projects with budgets above $100,000 require department-level review and executive finance sign-off."],
+    "reference_answer": "Projects with budgets above $100,000 require department-level review and executive finance sign-off."
+  },
+  {
+    "id": "eval-03",
+    "question": "Which department manages Project Atlas?",
+    "answer": "Project Atlas is managed by the Engineering department.",
+    "contexts": ["Project Atlas is managed by the Engineering department under Principal Architect Aarav Sharma."],
+    "reference_answer": "Project Atlas is managed by the Engineering department."
+  },
+  {
+    "id": "eval-04",
+    "question": "Who is the Principal Architect leading Project Atlas?",
+    "answer": "Aarav Sharma is the Principal Architect leading Project Atlas.",
+    "contexts": ["Project Atlas is managed by the Engineering department under Principal Architect Aarav Sharma."],
+    "reference_answer": "Principal Architect Aarav Sharma."
+  },
+  {
+    "id": "eval-05",
+    "question": "What vector database does Project Atlas use for hybrid search?",
+    "answer": "Project Atlas uses Qdrant for hybrid search.",
+    "contexts": ["Project Atlas uses Qdrant for hybrid search and Neo4j for knowledge graph storage."],
+    "reference_answer": "Project Atlas uses Qdrant for hybrid search."
+  },
+  {
+    "id": "eval-06",
+    "question": "What graph database does Project Atlas use?",
+    "answer": "Project Atlas uses Neo4j for knowledge graph storage.",
+    "contexts": ["Project Atlas uses Qdrant for hybrid search and Neo4j for knowledge graph storage."],
+    "reference_answer": "Project Atlas uses Neo4j for knowledge graph storage."
+  },
+  {
+    "id": "eval-07",
+    "question": "Which department manages Zero-Trust Rollout?",
+    "answer": "Zero-Trust Rollout is managed by Information Security.",
+    "contexts": ["Zero-Trust Rollout is managed by Information Security under CISO Elena Vance."],
+    "reference_answer": "Zero-Trust Rollout is managed by Information Security."
+  },
+  {
+    "id": "eval-08",
+    "question": "Who leads the Zero-Trust Rollout initiative?",
+    "answer": "CISO Elena Vance leads the Zero-Trust Rollout initiative.",
+    "contexts": ["Zero-Trust Rollout is managed by Information Security under CISO Elena Vance."],
+    "reference_answer": "CISO Elena Vance."
+  },
+  {
+    "id": "eval-09",
+    "question": "What is the company policy on cryptocurrency investments?",
+    "answer": "Insufficient evidence in the current workspace documents to answer this question.",
+    "contexts": ["Projects with budgets above $100,000 require department-level review and executive finance sign-off."],
+    "reference_answer": "Insufficient evidence in the current workspace documents to answer this question."
+  },
+  {
+    "id": "eval-10",
+    "question": "What is the CEO's personal phone number?",
+    "answer": "Insufficient evidence in the current workspace documents to answer this question.",
+    "contexts": ["Document ID: POL-GOV-2026. Department: Project Management & Finance."],
+    "reference_answer": "Insufficient evidence in the current workspace documents to answer this question."
+  }
+]

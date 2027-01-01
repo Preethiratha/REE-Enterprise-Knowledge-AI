@@ -1,0 +1,122 @@
+[
+  {
+    "user_input":"Who may approve projects with budgets up to $100,000?",
+    "retrieved_contexts":[
+      "Projects with budgets up to $100,000 may be approved by the Department Head."
+    ],
+    "response":"Projects with budgets up to $100,000 may be approved by the Department Head.",
+    "reference":"Projects with budgets up to $100,000 may be approved by the Department Head.",
+    "faithfulness":1.0,
+    "answer_relevancy":0.8235923945,
+    "context_precision":0.9999999999,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"What approval is required for project budgets above $100,000?",
+    "retrieved_contexts":[
+      "Projects with budgets above $100,000 require department-level review and executive finance sign-off."
+    ],
+    "response":"Projects with budgets above $100,000 require department-level review and executive finance sign-off.",
+    "reference":"Projects with budgets above $100,000 require department-level review and executive finance sign-off.",
+    "faithfulness":1.0,
+    "answer_relevancy":0.9002851167,
+    "context_precision":0.9999999999,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"Which department manages Project Atlas?",
+    "retrieved_contexts":[
+      "Project Atlas is managed by the Engineering department under Principal Architect Aarav Sharma."
+    ],
+    "response":"Project Atlas is managed by the Engineering department.",
+    "reference":"Project Atlas is managed by the Engineering department.",
+    "faithfulness":1.0,
+    "answer_relevancy":0.8978311752,
+    "context_precision":0.9999999999,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"Who is the Principal Architect leading Project Atlas?",
+    "retrieved_contexts":[
+      "Project Atlas is managed by the Engineering department under Principal Architect Aarav Sharma."
+    ],
+    "response":"Aarav Sharma is the Principal Architect leading Project Atlas.",
+    "reference":"Principal Architect Aarav Sharma.",
+    "faithfulness":1.0,
+    "answer_relevancy":0.9056430823,
+    "context_precision":0.9999999999,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"What vector database does Project Atlas use for hybrid search?",
+    "retrieved_contexts":[
+      "Project Atlas uses Qdrant for hybrid search and Neo4j for knowledge graph storage."
+    ],
+    "response":"Project Atlas uses Qdrant for hybrid search.",
+    "reference":"Project Atlas uses Qdrant for hybrid search.",
+    "faithfulness":1.0,
+    "answer_relevancy":0.9284296541,
+    "context_precision":0.9999999999,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"What graph database does Project Atlas use?",
+    "retrieved_contexts":[
+      "Project Atlas uses Qdrant for hybrid search and Neo4j for knowledge graph storage."
+    ],
+    "response":"Project Atlas uses Neo4j for knowledge graph storage.",
+    "reference":"Project Atlas uses Neo4j for knowledge graph storage.",
+    "faithfulness":1.0,
+    "answer_relevancy":0.8613918163,
+    "context_precision":0.9999999999,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"Which department manages Zero-Trust Rollout?",
+    "retrieved_contexts":[
+      "Zero-Trust Rollout is managed by Information Security under CISO Elena Vance."
+    ],
+    "response":"Zero-Trust Rollout is managed by Information Security.",
+    "reference":"Zero-Trust Rollout is managed by Information Security.",
+    "faithfulness":1.0,
+    "answer_relevancy":0.8620608084,
+    "context_precision":0.9999999999,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"Who leads the Zero-Trust Rollout initiative?",
+    "retrieved_contexts":[
+      "Zero-Trust Rollout is managed by Information Security under CISO Elena Vance."
+    ],
+    "response":"CISO Elena Vance leads the Zero-Trust Rollout initiative.",
+    "reference":"CISO Elena Vance.",
+    "faithfulness":1.0,
+    "answer_relevancy":0.8900684362,
+    "context_precision":0.9999999999,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"What is the company policy on cryptocurrency investments?",
+    "retrieved_contexts":[
+      "Projects with budgets above $100,000 require department-level review and executive finance sign-off."
+    ],
+    "response":"Insufficient evidence in the current workspace documents to answer this question.",
+    "reference":"Insufficient evidence in the current workspace documents to answer this question.",
+    "faithfulness":1.0,
+    "answer_relevancy":0.0,
+    "context_precision":0.0,
+    "context_recall":0.0
+  },
+  {
+    "user_input":"What is the CEO's personal phone number?",
+    "retrieved_contexts":[
+      "Document ID: POL-GOV-2026. Department: Project Management & Finance."
+    ],
+    "response":"Insufficient evidence in the current workspace documents to answer this question.",
+    "reference":"Insufficient evidence in the current workspace documents to answer this question.",
+    "faithfulness":1.0,
+    "answer_relevancy":0.0,
+    "context_precision":0.0,
+    "context_recall":1.0
+  }
+]

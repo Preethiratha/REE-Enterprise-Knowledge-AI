@@ -1,0 +1,12 @@
+PROJECT GOVERNANCE POLICY (FICTIONAL SAMPLE DATA)
+Document ID: POL-GOV-2026
+Department: Project Management & Finance
+
+1. Project Approval Thresholds
+- Projects with budgets up to $100,000 may be approved by the Department Head.
+- Projects with budgets above $100,000 require department-level review and executive finance sign-off.
+
+2. Active Strategic Initiatives
+- Project Atlas is managed by the Engineering department under Principal Architect Aarav Sharma.
+- Project Atlas uses Qdrant for hybrid search and Neo4j for knowledge graph storage.
+- Zero-Trust Rollout is managed by Information Security under CISO Elena Vance.
