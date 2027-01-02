@@ -33,6 +33,7 @@ class Settings(BaseSettings):
     QDRANT_URL: str = ""
     QDRANT_API_KEY: str = ""
     QDRANT_COLLECTION_NAME: str = "enterprise_knowledge_chunks"
+    QDRANT_LOCAL_PATH: str = "./qdrant_data"
 
     # Neo4j
     NEO4J_URI: str = ""

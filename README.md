@@ -16,6 +16,7 @@ An enterprise knowledge management platform implementing:
 `User → Next.js Frontend (Vercel) → FastAPI Backend (Docker / Render) → Supabase + Qdrant + Neo4j + Gemini / Hugging Face`
 
 - **Hosted Inference Note**: Hugging Face Inference Providers returned `402` (card verification required), so `INFERENCE_PROVIDER=gemini` (`text-embedding-004` at 384-dim + `gemini-3.5-flash-lite`) is configured as the default no-card free-tier provider, while Hugging Face remains preserved as a configurable option.
+- **Qdrant Embedded Local Mode**: When `QDRANT_URL` is empty or `local`, `qdrant-client` runs in embedded local mode (`QDRANT_LOCAL_PATH=./qdrant_data`) with a single Uvicorn worker (`--workers 1`)—requiring no credit card or external Qdrant server. On Render Free tier, local disk is ephemeral and resets on container restarts (documents remain safely in Supabase PostgreSQL/Storage).
 
 ## RAGAS Evaluation Results (10 Synthetic Questions)
 - **Faithfulness**: `1.00`

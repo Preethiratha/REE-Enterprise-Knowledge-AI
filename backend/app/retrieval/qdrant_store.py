@@ -34,21 +34,25 @@ def build_sparse_vector(text: str) -> qmodels.SparseVector:
     )
 
 
+_LOCAL_QDRANT_CLIENT: Optional[QdrantClient] = None
+
+
 class QdrantHybridStore:
-    """Qdrant Cloud store supporting dense + sparse hybrid search with RRF."""
+    """Qdrant store supporting remote URL or embedded local path (dense + sparse RRF)."""
 
     def __init__(self) -> None:
+        global _LOCAL_QDRANT_CLIENT
         self.settings = get_settings()
-        if not self.settings.QDRANT_URL:
-            raise HTTPException(
-                status_code=status.HTTP_503_SERVICE_UNAVAILABLE,
-                detail="Qdrant URL is not configured.",
+        if self.settings.QDRANT_URL and self.settings.QDRANT_URL.lower() != "local":
+            self.client = QdrantClient(
+                url=self.settings.QDRANT_URL,
+                api_key=self.settings.QDRANT_API_KEY or None,
+                timeout=30,
             )
-        self.client = QdrantClient(
-            url=self.settings.QDRANT_URL,
-            api_key=self.settings.QDRANT_API_KEY or None,
-            timeout=30,
-        )
+        else:
+            if _LOCAL_QDRANT_CLIENT is None:
+                _LOCAL_QDRANT_CLIENT = QdrantClient(path=self.settings.QDRANT_LOCAL_PATH)
+            self.client = _LOCAL_QDRANT_CLIENT
         self.collection = self.settings.QDRANT_COLLECTION_NAME
 
     def ensure_collection(self) -> None:
